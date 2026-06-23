@@ -1,0 +1,2174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHD Restaurant — Exceptional Dining in Port Harcourt, GRA</title>
+<meta name="description" content="PHD Restaurant, 17 Apara Road GRA, Port Harcourt. Fine dining blending Nigerian native dishes and continental cuisine — jollof, suya, pepper soup, pasta, grills and more. Open daily, dine-in & delivery.">
+<meta name="theme-color" content="#150F0A">
+
+<meta property="og:title" content="PHD Restaurant — Exceptional Dining in Port Harcourt">
+<meta property="og:description" content="Taste unforgettable flavors crafted with passion and served with excellence. 17 Apara Road, GRA, Port Harcourt.">
+<meta property="og:type" content="restaurant.restaurant">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23150F0A'/%3E%3Ctext x='50' y='62' font-family='Georgia' font-size='44' fill='%23C9A24B' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+
+<style>
+/* ============================================================
+   PHD RESTAURANT — DESIGN TOKENS
+   ============================================================ */
+:root{
+  --charcoal-950:#130D08;
+  --charcoal-900:#1A130C;
+  --charcoal-800:#241B12;
+  --charcoal-700:#332619;
+  --charcoal-600:#473521;
+
+  --cream-50:#FAF3E6;
+  --cream-100:#F4EBD8;
+  --beige-200:#EADBC0;
+  --beige-300:#DEC9A0;
+
+  --ink-900:#1E1610;
+  --ink-700:#4A3B2A;
+  --ink-500:#6E5B43;
+
+  --gold-200:#F0DCA0;
+  --gold-300:#E6C679;
+  --gold-500:#C9A24B;
+  --gold-600:#A9813A;
+  --gold-800:#7A5C28;
+
+  --ember-400:#C96A3E;
+  --ember-600:#9C4221;
+
+  --glass-fill:rgba(36,27,18,0.55);
+  --glass-fill-light:rgba(250,243,230,0.6);
+  --glass-border:rgba(230,198,121,0.22);
+
+  --shadow-soft:0 24px 70px -28px rgba(0,0,0,.55);
+  --shadow-tight:0 10px 30px -12px rgba(0,0,0,.45);
+
+  --radius-xl:32px;
+  --radius-lg:24px;
+  --radius-md:16px;
+  --radius-sm:10px;
+
+  --ff:'Urbanist', sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+
+  --container:1240px;
+}
+
+/* dish tone gradients — used by .plate / gallery panels */
+.tone-jollof{ --tone:conic-gradient(from 220deg, #7c2615, #c2542a 35%, #e3923f 60%, #c2542a 80%, #7c2615); }
+.tone-egusi{ --tone:conic-gradient(from 200deg, #44490f, #76822c 35%, #c7a93c 60%, #76822c 80%, #44490f); }
+.tone-suya{ --tone:conic-gradient(from 210deg, #2c1c10, #5c3520 35%, #a05a2c 60%, #5c3520 80%, #2c1c10); }
+.tone-pepper{ --tone:conic-gradient(from 230deg, #5c1414, #a92e22 35%, #df7136 60%, #a92e22 80%, #5c1414); }
+.tone-prawn{ --tone:conic-gradient(from 200deg, #16323c, #2f6063 35%, #e0a25a 60%, #2f6063 80%, #16323c); }
+.tone-rice{ --tone:conic-gradient(from 210deg, #4a3210, #ad8a32 35%, #ecd99a 60%, #ad8a32 80%, #4a3210); }
+.tone-pasta{ --tone:conic-gradient(from 220deg, #4c1414, #8a2f2a 35%, #d4a44a 60%, #8a2f2a 80%, #4c1414); }
+.tone-cream{ --tone:conic-gradient(from 210deg, #463218, #a9813a 35%, #f0dca0 60%, #a9813a 80%, #463218); }
+.tone-charcoal{ --tone:conic-gradient(from 220deg, #100b06, #332619 35%, #7a5c28 60%, #332619 80%, #100b06); }
+.tone-shawarma{ --tone:conic-gradient(from 215deg, #3a2410, #87572a 35%, #e0b25a 60%, #87572a 80%, #3a2410); }
+.tone-breakfast{ --tone:conic-gradient(from 205deg, #5c3414, #c2812e 35%, #f0d28a 60%, #c2812e 80%, #5c3414); }
+.tone-salad{ --tone:conic-gradient(from 225deg, #2c3a14, #6e8a2a 35%, #d4d68a 60%, #6e8a2a 80%, #2c3a14); }
+
+/* ============================================================
+   RESET
+   ============================================================ */
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce){
+  html{ scroll-behavior:auto; }
+  *,*::before,*::after{ animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important; scroll-behavior:auto !important; }
+}
+body{
+  font-family:var(--ff);
+  background:var(--cream-50);
+  color:var(--ink-900);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  line-height:1.5;
+}
+img,svg{ display:block; max-width:100%; }
+a{ color:inherit; text-decoration:none; }
+ul{ list-style:none; }
+button,input,select,textarea{ font-family:inherit; color:inherit; }
+button{ cursor:pointer; background:none; border:none; }
+h1,h2,h3,h4{ font-weight:800; letter-spacing:-0.02em; line-height:1.08; }
+.container{ width:100%; max-width:1200px; margin-inline:auto; padding-inline:clamp(20px,5vw,48px); }
+
+:focus-visible{ outline:2px solid var(--gold-500); outline-offset:3px; border-radius:4px; }
+
+/* scrollbar accent */
+::-webkit-scrollbar{ width:10px; }
+::-webkit-scrollbar-track{ background:var(--charcoal-950); }
+::-webkit-scrollbar-thumb{ background:var(--gold-600); border-radius:10px; }
+
+/* ============================================================
+   UTILITIES
+   ============================================================ */
+.eyebrow{
+  display:inline-flex; align-items:center; gap:10px;
+  font-size:12.5px; font-weight:700; letter-spacing:0.28em; text-transform:uppercase;
+  color:var(--gold-600);
+}
+.eyebrow::before{ content:""; width:26px; height:1.5px; background:var(--gold-500); display:inline-block; }
+.section-head{ max-width:680px; margin-bottom:clamp(36px,5vw,56px); }
+.section-head.center{ margin-inline:auto; text-align:center; }
+.section-head h2{ font-size:clamp(32px,4.2vw,52px); margin-top:14px; }
+.section-head p{ margin-top:16px; font-size:17px; color:var(--ink-500); }
+.dark .section-head p{ color:rgba(244,235,216,0.72); }
+
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:10px;
+  padding:16px 32px; border-radius:100px; font-weight:700; font-size:14.5px;
+  letter-spacing:0.02em; white-space:nowrap;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease), background-color .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
+}
+.btn-gold{
+  background:linear-gradient(135deg, var(--gold-300), var(--gold-600));
+  color:var(--charcoal-950);
+  box-shadow:0 14px 34px -12px rgba(201,162,75,.65);
+}
+.btn-gold:hover{ transform:translateY(-3px); box-shadow:0 20px 42px -14px rgba(201,162,75,.8); }
+.btn-ghost{
+  background:rgba(255,255,255,0.06);
+  border:1.5px solid rgba(244,235,216,0.4);
+  color:var(--cream-50);
+  backdrop-filter:blur(8px);
+}
+.btn-ghost:hover{ background:rgba(255,255,255,0.14); border-color:var(--gold-300); transform:translateY(-3px); }
+.btn-outline-dark{
+  border:1.5px solid var(--ink-900); color:var(--ink-900); background:transparent;
+}
+.btn-outline-dark:hover{ background:var(--ink-900); color:var(--cream-50); }
+.btn-sm{ padding:12px 22px; font-size:13px; }
+.btn-block{ width:100%; }
+
+.reveal{ opacity:0; transform:translateY(28px); transition:opacity .9s var(--ease), transform .9s var(--ease); }
+.reveal.in{ opacity:1; transform:translateY(0); }
+.reveal-stagger > *{ transition-delay:calc(var(--i,0) * 90ms); }
+
+.glass-card{
+  background:var(--glass-fill);
+  border:1px solid var(--glass-border);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  border-radius:var(--radius-lg);
+}
+
+/* ============================================================
+   LOADER
+   ============================================================ */
+#loader{
+  position:fixed; inset:0; z-index:9999; background:var(--charcoal-950);
+  display:flex; align-items:center; justify-content:center; flex-direction:column; gap:18px;
+  transition:opacity .7s var(--ease), visibility .7s var(--ease);
+}
+#loader.hide{ opacity:0; visibility:hidden; pointer-events:none; }
+.loader-mark{
+  font-size:15px; font-weight:900; letter-spacing:.5em; color:var(--gold-300);
+  position:relative; padding-left:.5em;
+}
+.loader-bar{ width:160px; height:2px; background:rgba(230,198,121,0.18); border-radius:2px; overflow:hidden; }
+.loader-bar::after{
+  content:""; display:block; width:40%; height:100%; background:var(--gold-500);
+  animation:loaderslide 1.1s ease-in-out infinite;
+}
+@keyframes loaderslide{
+  0%{ transform:translateX(-100%); } 50%{ transform:translateX(150%); } 100%{ transform:translateX(330%); }
+}
+
+/* scroll progress */
+#progress{
+  position:fixed; top:0; left:0; height:3px; width:0%; background:linear-gradient(90deg,var(--gold-300),var(--gold-600));
+  z-index:1001; transition:width .12s linear;
+}
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+#navbar{
+  position:fixed; top:0; left:0; right:0; z-index:900;
+  padding:22px 0;
+  transition:padding .4s var(--ease), background-color .4s var(--ease), box-shadow .4s var(--ease);
+}
+#navbar .nav-inner{
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  background:rgba(19,13,8,0.0);
+  border:1px solid transparent;
+  border-radius:100px;
+  padding:10px 10px 10px 22px;
+  transition:all .4s var(--ease);
+}
+#navbar.scrolled{ padding:12px 0; }
+#navbar.scrolled .nav-inner{
+  background:rgba(19,13,8,0.72);
+  border-color:var(--glass-border);
+  backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+  box-shadow:var(--shadow-tight);
+}
+.logo{ display:flex; align-items:baseline; gap:7px; }
+.logo .mark{ font-size:24px; font-weight:900; letter-spacing:0.04em; color:var(--gold-300); }
+.logo .sub{ font-size:9.5px; font-weight:700; letter-spacing:.32em; color:rgba(244,235,216,0.6); text-transform:uppercase; }
+
+.nav-links{ display:flex; align-items:center; gap:36px; }
+.nav-links a{
+  font-size:14.5px; font-weight:600; color:rgba(244,235,216,0.82);
+  position:relative; padding:6px 0;
+}
+.nav-links a::after{
+  content:""; position:absolute; left:0; bottom:0; height:1.5px; width:0; background:var(--gold-300);
+  transition:width .35s var(--ease);
+}
+.nav-links a:hover{ color:var(--gold-200); }
+.nav-links a:hover::after{ width:100%; }
+
+.nav-actions{ display:flex; align-items:center; gap:14px; }
+.nav-toggle{
+  display:none; width:44px; height:44px; border-radius:50%; align-items:center; justify-content:center;
+  background:rgba(244,235,216,0.08); border:1px solid var(--glass-border);
+}
+.nav-toggle span{ position:relative; width:18px; height:2px; background:var(--gold-300); display:block; }
+.nav-toggle span::before,.nav-toggle span::after{
+  content:""; position:absolute; left:0; width:18px; height:2px; background:var(--gold-300); transition:transform .3s var(--ease), top .3s var(--ease);
+}
+.nav-toggle span::before{ top:-6px; }
+.nav-toggle span::after{ top:6px; }
+.nav-toggle.active span{ background:transparent; }
+.nav-toggle.active span::before{ top:0; transform:rotate(45deg); }
+.nav-toggle.active span::after{ top:0; transform:rotate(-45deg); }
+
+#mobile-menu{
+  position:fixed; inset:0; z-index:880; background:var(--charcoal-950);
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:30px;
+  opacity:0; visibility:hidden; transform:translateY(-12px);
+  transition:opacity .45s var(--ease), visibility .45s var(--ease), transform .45s var(--ease);
+}
+#mobile-menu.open{ opacity:1; visibility:visible; transform:translateY(0); }
+#mobile-menu a{ font-size:26px; font-weight:700; color:var(--cream-100); }
+#mobile-menu a:hover{ color:var(--gold-300); }
+
+/* ============================================================
+   HERO
+   ============================================================ */
+#hero{
+  position:relative; min-height:100svh; display:flex; flex-direction:column; justify-content:center;
+  background:
+    radial-gradient(60% 50% at 50% 18%, rgba(201,162,75,0.16), transparent 70%),
+    radial-gradient(120% 90% at 50% 0%, var(--charcoal-800), var(--charcoal-950) 60%);
+  overflow:hidden;
+  padding-top:140px; padding-bottom:70px;
+  isolation:isolate;
+}
+#hero::before{
+  /* subtle plate / spotlight ring */
+  content:""; position:absolute; top:-10%; left:50%; translate:-50% 0;
+  width:min(900px,140vw); aspect-ratio:1/1; border-radius:50%;
+  background:radial-gradient(circle, rgba(230,198,121,0.10), transparent 60%);
+  z-index:-1;
+}
+#hero::after{
+  content:""; position:absolute; inset:0;
+  background-image:
+    repeating-linear-gradient(115deg, rgba(255,255,255,0.025) 0 2px, transparent 2px 70px);
+  pointer-events:none; z-index:0;
+}
+.hero-inner{ position:relative; z-index:2; color:var(--cream-50); text-align:center; }
+.hero-inner .eyebrow{ justify-content:center; color:var(--gold-300); }
+.hero-inner .eyebrow::before{ background:var(--gold-300); }
+#hero h1{
+  margin-top:22px; font-size:clamp(40px,7vw,92px); font-weight:900; color:var(--cream-50);
+  max-width:18ch; margin-inline:auto; letter-spacing:-0.025em;
+}
+#hero h1 em{ font-style:italic; font-weight:600; color:var(--gold-300); }
+#hero .lede{
+  margin:24px auto 0; max-width:560px; font-size:clamp(16px,1.6vw,19px); color:rgba(244,235,216,0.78);
+}
+.hero-ctas{ display:flex; align-items:center; justify-content:center; gap:18px; margin-top:40px; flex-wrap:wrap; }
+
+.hero-stats{
+  position:relative; z-index:2; margin-top:clamp(48px,8vw,86px);
+  display:grid; grid-template-columns:repeat(3,1fr); gap:18px;
+  max-width:840px; margin-inline:auto; padding-inline:clamp(20px,5vw,48px);
+}
+.stat-card{
+  padding:22px 18px; text-align:center; color:var(--cream-50);
+  transform:translateY(0); transition:transform .5s var(--ease);
+}
+.stat-card:hover{ transform:translateY(-6px); }
+.stat-card .num{ font-size:clamp(22px,2.6vw,30px); font-weight:300; color:var(--gold-300); display:block; }
+.stat-card .lbl{ font-size:12.5px; margin-top:4px; color:rgba(244,235,216,0.72); font-weight:600; letter-spacing:0.04em; }
+
+.scroll-cue{
+  position:absolute; bottom:18px; left:50%; translate:-50% 0; z-index:2;
+  display:flex; flex-direction:column; align-items:center; gap:8px; color:rgba(244,235,216,0.5);
+}
+.scroll-cue .dot-track{ width:1px; height:34px; background:rgba(230,198,121,0.3); position:relative; overflow:hidden; }
+.scroll-cue .dot-track::after{
+  content:""; position:absolute; top:0; left:0; width:100%; height:10px; background:var(--gold-300);
+  animation:scrolldot 2.1s ease-in-out infinite;
+}
+@keyframes scrolldot{ 0%{ top:-10px; } 60%{ top:34px; } 100%{ top:34px; } }
+.scroll-cue span{ font-size:10px; letter-spacing:.25em; text-transform:uppercase; }
+
+/* marquee */
+.marquee{
+  background:var(--charcoal-900); border-top:1px solid var(--glass-border); border-bottom:1px solid var(--glass-border);
+  overflow:hidden; padding:16px 0; position:relative;
+}
+.marquee-track{ display:flex; width:max-content; gap:46px; animation:marquee 32s linear infinite; }
+.marquee:hover .marquee-track{ animation-play-state:paused; }
+.marquee-track span{
+  font-size:13.5px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; color:var(--gold-300);
+  display:flex; align-items:center; gap:46px; white-space:nowrap;
+}
+.marquee-track span::after{ content:"✦"; color:var(--ember-400); margin-left:46px; }
+@keyframes marquee{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+
+/* ============================================================
+   ABOUT
+   ============================================================ */
+#about{ background:var(--cream-50); padding-block:clamp(80px,10vw,140px); }
+.about-grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(40px,6vw,90px); align-items:center; }
+.about-copy p{ color:var(--ink-700); font-size:16.5px; margin-top:16px; }
+.about-copy p + p{ margin-top:14px; }
+.about-chips{ display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:32px; }
+.chip{
+  display:flex; align-items:center; gap:12px; padding:14px 16px;
+  background:var(--cream-100); border:1px solid var(--beige-300); border-radius:var(--radius-md);
+  font-size:14px; font-weight:700; color:var(--ink-900);
+}
+.chip svg{ width:20px; height:20px; flex-shrink:0; color:var(--gold-600); }
+
+.about-visual{ position:relative; aspect-ratio:1/1.05; }
+.about-frame{
+  position:absolute; inset:0; border-radius:var(--radius-xl);
+  background:linear-gradient(155deg, var(--charcoal-800), var(--charcoal-950));
+  overflow:hidden; box-shadow:var(--shadow-soft);
+}
+.about-frame::before{
+  content:""; position:absolute; inset:0;
+  background-image:radial-gradient(rgba(230,198,121,0.12) 1px, transparent 1px);
+  background-size:16px 16px; opacity:.5;
+}
+.about-plate-1{ position:absolute; width:62%; aspect-ratio:1/1; top:10%; left:8%; }
+.about-plate-2{ position:absolute; width:38%; aspect-ratio:1/1; bottom:8%; right:8%; }
+.about-badge{
+  position:absolute; left:-6%; bottom:14%; padding:18px 22px; max-width:220px;
+  color:var(--cream-50); z-index:3;
+}
+.about-badge .num{ font-size:34px; font-weight:300; color:var(--gold-300); }
+.about-badge .txt{ font-size:12.5px; color:rgba(244,235,216,0.78); margin-top:2px; font-weight:600; }
+.about-tag{
+  position:absolute; top:8%; right:-4%; padding:10px 16px; z-index:3;
+  font-size:11.5px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--gold-200);
+}
+
+/* dish plate component */
+.plate{
+  position:relative; border-radius:50%; background:var(--tone, conic-gradient(var(--gold-600),var(--gold-300)));
+  box-shadow:
+    inset 0 0 0 3px rgba(230,198,121,.5),
+    inset 0 14px 28px rgba(0,0,0,.4),
+    inset 0 -10px 20px rgba(255,255,255,.06),
+    0 20px 40px -18px rgba(0,0,0,.6);
+  display:flex; align-items:center; justify-content:center;
+}
+.plate::before{
+  content:""; position:absolute; inset:14%; border-radius:50%;
+  border:1px dashed rgba(255,255,255,0.18);
+}
+.plate::after{
+  content:""; position:absolute; width:34%; height:34%; border-radius:50%; top:14%; left:18%;
+  background:radial-gradient(circle, rgba(255,255,255,.35), transparent 70%); filter:blur(2px);
+}
+.plate-label{
+  position:relative; z-index:2; text-align:center; font-weight:800; color:rgba(255,255,255,.92);
+  text-transform:uppercase; letter-spacing:.06em; padding:0 14%;
+  text-shadow:0 2px 10px rgba(0,0,0,.5);
+}
+
+/* ============================================================
+   WHY CHOOSE US
+   ============================================================ */
+#why{ background:linear-gradient(180deg, var(--beige-200), var(--cream-50)); padding-block:clamp(80px,10vw,130px); }
+.why-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+.why-card{
+  background:var(--cream-50); border:1px solid var(--beige-300); border-radius:var(--radius-lg);
+  padding:32px 26px; transition:transform .45s var(--ease), box-shadow .45s var(--ease), border-color .45s var(--ease);
+}
+.why-card:hover{ transform:translateY(-8px); box-shadow:var(--shadow-tight); border-color:var(--gold-500); }
+.why-icon{
+  width:54px; height:54px; border-radius:16px; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(135deg, var(--charcoal-800), var(--charcoal-950)); margin-bottom:20px;
+  transition:transform .45s var(--ease);
+}
+.why-card:hover .why-icon{ transform:rotate(-8deg) scale(1.06); }
+.why-icon svg{ width:26px; height:26px; color:var(--gold-300); }
+.why-card h3{ font-size:19px; margin-bottom:8px; }
+.why-card p{ font-size:14.5px; color:var(--ink-500); }
+
+/* ============================================================
+   MENU
+   ============================================================ */
+#menu{ background:var(--cream-50); padding-block:clamp(80px,10vw,140px); }
+.menu-filters{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:44px; }
+.filter-btn{
+  padding:11px 22px; border-radius:100px; font-size:13.5px; font-weight:700; letter-spacing:.02em;
+  border:1.5px solid var(--beige-300); color:var(--ink-700); background:transparent;
+  transition:all .35s var(--ease);
+}
+.filter-btn:hover{ border-color:var(--gold-500); color:var(--ink-900); }
+.filter-btn.active{ background:var(--ink-900); border-color:var(--ink-900); color:var(--cream-50); }
+
+.menu-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:26px; }
+.dish-card{
+  background:var(--cream-100); border:1px solid var(--beige-300); border-radius:var(--radius-lg);
+  padding:26px 22px 24px; text-align:center; position:relative;
+  transition:transform .5s var(--ease), box-shadow .5s var(--ease);
+}
+.dish-image{
+    width:158px;
+    height:158px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:0 auto 18px;
+    border:4px solid #C9A24B;
+    transition:transform .6s ease;
+}
+
+.dish-card:hover .dish-image{
+    transform:scale(1.08);
+}
+.dish-card:hover{ transform:translateY(-8px); box-shadow:var(--shadow-tight); }
+.dish-card .plate{ width:118px; height:118px; margin:0 auto 18px; transition:transform .6s var(--ease); }
+.dish-card:hover .plate{ transform:rotate(8deg) scale(1.05); }
+.dish-card .plate-label{ font-size:11px; }
+.dish-card h3{ font-size:17px; margin-bottom:6px; }
+.dish-card p{ font-size:13px; color:var(--ink-500); min-height:38px; }
+.dish-card .price{
+  margin-top:14px; display:inline-flex; align-items:baseline; gap:3px;
+  font-weight:300; font-size:21px; color:var(--gold-700,var(--gold-600));
+}
+.dish-card .price small{ font-size:11px; font-weight:700; color:var(--ink-500); }
+.dish-card .order-btn{ margin-top:16px; width:100%; }
+.dish-card .order-btn svg{ flex-shrink:0; }
+.sig-card .order-btn{ align-self:flex-start; }
+.tag-popular{
+  position:absolute; top:14px; right:14px; background:var(--ember-600); color:var(--cream-50);
+  font-size:9.5px; font-weight:800; letter-spacing:.08em; text-transform:uppercase;
+  padding:5px 10px; border-radius:100px;
+}
+.menu-cta{ text-align:center; margin-top:50px; }
+.menu-cta p{ color:var(--ink-500); font-size:14px; margin-top:14px; }
+
+/* ============================================================
+   CHEF SPECIAL / SIGNATURE COMBOS
+   ============================================================ */
+#signature{
+  background:linear-gradient(180deg, var(--charcoal-950), var(--charcoal-900) 50%, var(--charcoal-950));
+  padding-block:clamp(80px,10vw,140px); position:relative; overflow:hidden;
+}
+#signature::before{
+  content:""; position:absolute; top:-20%; right:-10%; width:600px; height:600px; border-radius:50%;
+  background:radial-gradient(circle, rgba(201,162,75,0.14), transparent 70%);
+}
+.sig-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; position:relative; z-index:1; }
+.sig-card{
+  border-radius:var(--radius-lg); padding:32px 28px; color:var(--cream-50);
+  display:flex; flex-direction:column; gap:18px; min-height:340px;
+}
+.sig-card .plate{ width:90px; height:90px; }
+.sig-card h3{ font-size:22px; color:var(--cream-50); }
+.sig-card p{ font-size:14px; color:rgba(244,235,216,0.7); flex:1; }
+.sig-card .price{ font-weight:300; font-size:26px; color:var(--gold-300); }
+.sig-card .price small{ font-size:11px; font-weight:700; color:rgba(244,235,216,.6); }
+
+/* ============================================================
+   GALLERY
+   ============================================================ */
+#gallery{ background:var(--beige-200); padding-block:clamp(80px,10vw,140px); }
+.masonry{ columns:4 240px; column-gap:20px; }
+.g-item{
+  break-inside:avoid; margin-bottom:20px; border-radius:var(--radius-lg); position:relative; overflow:hidden;
+  cursor:pointer; box-shadow:var(--shadow-tight);
+}
+.g-item img-fake{ display:block; width:100%; }
+.g-panel{
+  width:100%; display:flex; align-items:flex-end; padding:18px;
+  position:relative;
+}
+.g-panel::before{
+  content:""; position:absolute; inset:0; background:linear-gradient(180deg, transparent 40%, rgba(0,0,0,.65));
+}
+.g-panel .g-cap{ position:relative; z-index:1; color:var(--cream-50); }
+.g-panel .g-cap b{ display:block; font-size:15px; font-weight:800; }
+.g-panel .g-cap span{ font-size:11.5px; color:rgba(244,235,216,.75); letter-spacing:.04em; }
+.g-item:hover .g-panel{ filter:brightness(1.08); }
+.g-item .g-zoom{
+  position:absolute; top:14px; right:14px; width:34px; height:34px; border-radius:50%;
+  background:rgba(0,0,0,.35); border:1px solid rgba(255,255,255,.3); display:flex; align-items:center; justify-content:center;
+  opacity:0; transform:scale(.8); transition:all .35s var(--ease); z-index:2;
+}
+.g-item:hover .g-zoom{ opacity:1; transform:scale(1); }
+.g-zoom svg{ width:15px; height:15px; color:#fff; }
+
+/* lightbox */
+#lightbox{
+  position:fixed; inset:0; z-index:1100; background:rgba(10,7,4,0.92); backdrop-filter:blur(6px);
+  display:flex; align-items:center; justify-content:center; padding:30px;
+  opacity:0; visibility:hidden; transition:opacity .4s var(--ease), visibility .4s var(--ease);
+}
+#lightbox.open{ opacity:1; visibility:visible; }
+.lb-box{
+  max-width:560px; width:100%; border-radius:var(--radius-xl); overflow:hidden; position:relative;
+  transform:scale(.92); transition:transform .4s var(--ease);
+}
+#lightbox.open .lb-box{ transform:scale(1); }
+.lb-panel{ aspect-ratio:4/3; display:flex; align-items:flex-end; padding:30px; position:relative; }
+.lb-panel::before{ content:""; position:absolute; inset:0; background:linear-gradient(180deg, transparent 30%, rgba(0,0,0,.7)); }
+.lb-cap{ position:relative; z-index:1; color:#fff; }
+.lb-cap b{ font-size:24px; font-weight:800; }
+.lb-cap p{ font-size:13.5px; color:rgba(255,255,255,.78); margin-top:8px; max-width:42ch; }
+.lb-close{
+  position:absolute; top:18px; right:18px; width:40px; height:40px; border-radius:50%;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.3); display:flex; align-items:center; justify-content:center;
+  z-index:2;
+}
+.lb-close svg{ width:16px; height:16px; color:#fff; }
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+#testimonials{
+  background:linear-gradient(180deg, var(--charcoal-950), var(--charcoal-900));
+  padding-block:clamp(80px,10vw,140px); overflow:hidden;
+}
+.t-track-wrap{ position:relative; max-width:760px; margin-inline:auto; }
+.t-track{ display:flex; transition:transform .6s var(--ease); }
+.t-slide{ flex:0 0 100%; padding:6px; }
+.t-card{
+  padding:clamp(30px,5vw,50px); text-align:center; color:var(--cream-50);
+}
+.t-stars{ display:flex; gap:5px; justify-content:center; margin-bottom:22px; }
+.t-stars svg{ width:18px; height:18px; color:var(--gold-300); }
+.t-quote{ font-size:clamp(18px,2.2vw,23px); font-weight:500; line-height:1.55; font-style:italic; max-width:50ch; margin-inline:auto; }
+.t-who{ display:flex; align-items:center; justify-content:center; gap:12px; margin-top:28px; }
+.t-avatar{
+  width:48px; height:48px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(135deg, var(--gold-300), var(--gold-600)); color:var(--charcoal-950);
+  font-weight:800; font-size:15px; border:2px solid rgba(230,198,121,.4);
+}
+.t-meta{ text-align:left; }
+.t-meta b{ display:block; font-size:14.5px; color:var(--cream-50); }
+.t-meta span{ font-size:12px; color:rgba(244,235,216,.6); }
+.t-dots{ display:flex; justify-content:center; gap:10px; margin-top:36px; }
+.t-dot{ width:9px; height:9px; border-radius:50%; background:rgba(244,235,216,.25); transition:all .35s var(--ease); }
+.t-dot.active{ background:var(--gold-300); width:26px; border-radius:6px; }
+.t-arrows{ display:flex; justify-content:center; gap:14px; margin-top:24px; }
+.t-arrow{
+  width:42px; height:42px; border-radius:50%; border:1px solid var(--glass-border); display:flex; align-items:center; justify-content:center;
+  color:var(--gold-300); transition:all .3s var(--ease);
+}
+.t-arrow:hover{ background:rgba(230,198,121,.12); }
+.t-arrow svg{ width:16px; height:16px; }
+
+/* ============================================================
+   RESERVATION
+   ============================================================ */
+#reserve{ background:var(--cream-50); padding-block:clamp(80px,10vw,140px); }
+.reserve-wrap{
+  display:grid; grid-template-columns:0.9fr 1.1fr; border-radius:var(--radius-xl); overflow:hidden; box-shadow:var(--shadow-soft);
+}
+.reserve-side{
+  background:linear-gradient(165deg, var(--charcoal-800), var(--charcoal-950));
+  color:var(--cream-50); padding:clamp(36px,4vw,56px); display:flex; flex-direction:column; justify-content:space-between;
+  position:relative; overflow:hidden;
+}
+.reserve-side::before{
+  content:""; position:absolute; bottom:-20%; left:-10%; width:300px; height:300px; border-radius:50%;
+  background:radial-gradient(circle, rgba(201,162,75,.18), transparent 70%);
+}
+.reserve-side .plate{ width:120px; height:120px; margin-bottom:30px; position:relative; z-index:1; }
+.reserve-side h3{ font-size:clamp(24px,2.6vw,30px); color:var(--cream-50); position:relative; z-index:1; }
+.reserve-side p{ font-size:14.5px; color:rgba(244,235,216,.7); margin-top:14px; position:relative; z-index:1; }
+.reserve-points{ margin-top:28px; display:flex; flex-direction:column; gap:14px; position:relative; z-index:1; }
+.reserve-points li{ display:flex; gap:12px; align-items:flex-start; font-size:13.5px; color:rgba(244,235,216,.8); }
+.reserve-points svg{ width:18px; height:18px; color:var(--gold-300); flex-shrink:0; margin-top:1px; }
+
+.reserve-form{ background:var(--cream-100); padding:clamp(32px,4vw,56px); }
+.form-row{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.field{ margin-bottom:20px; }
+.field label{ display:block; font-size:12.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-700); margin-bottom:8px; }
+.field input, .field select, .field textarea{
+  width:100%; padding:14px 16px; border-radius:var(--radius-sm); border:1.5px solid var(--beige-300);
+  background:var(--cream-50); font-size:14.5px; color:var(--ink-900); transition:border-color .3s var(--ease), box-shadow .3s var(--ease);
+}
+.field input:focus, .field select:focus, .field textarea:focus{
+  border-color:var(--gold-500); box-shadow:0 0 0 4px rgba(201,162,75,.15); outline:none;
+}
+.field textarea{ resize:vertical; min-height:90px; }
+.form-success{
+  display:none; align-items:center; gap:16px; padding:20px; border-radius:var(--radius-md);
+  background:rgba(156,66,33,.08); border:1px solid rgba(156,66,33,.25); margin-bottom:22px;
+}
+.form-success.show{ display:flex; }
+.form-success svg{ width:26px; height:26px; color:var(--ember-600); flex-shrink:0; }
+.form-success b{ display:block; font-size:14.5px; }
+.form-success span{ font-size:12.5px; color:var(--ink-500); }
+
+/* ============================================================
+   LOCATION
+   ============================================================ */
+#location{ background:linear-gradient(180deg, var(--beige-200), var(--cream-50)); padding-block:clamp(80px,10vw,140px); }
+.loc-grid{ display:grid; grid-template-columns:1.1fr 0.9fr; gap:30px; align-items:stretch; }
+.loc-map{ border-radius:var(--radius-xl); overflow:hidden; box-shadow:var(--shadow-soft); min-height:420px; position:relative; }
+.loc-map iframe{ width:100%; height:100%; min-height:420px; border:0; filter:saturate(.85) contrast(1.05); }
+.loc-cards{ display:flex; flex-direction:column; gap:16px; }
+.loc-card{
+  background:var(--cream-50); border:1px solid var(--beige-300); border-radius:var(--radius-lg);
+  padding:24px; display:flex; gap:16px; align-items:flex-start; flex:1;
+  transition:transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.loc-card:hover{ transform:translateY(-5px); box-shadow:var(--shadow-tight); }
+.loc-card .ic{
+  width:46px; height:46px; border-radius:14px; flex-shrink:0; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(135deg, var(--charcoal-800), var(--charcoal-950));
+}
+.loc-card .ic svg{ width:21px; height:21px; color:var(--gold-300); }
+.loc-card h4{ font-size:15.5px; margin-bottom:4px; }
+.loc-card p{ font-size:13.5px; color:var(--ink-500); }
+.loc-card a{ color:var(--gold-700,var(--gold-600)); font-weight:700; }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{ background:var(--charcoal-950); color:rgba(244,235,216,.7); padding-top:clamp(60px,8vw,100px); }
+.footer-grid{ display:grid; grid-template-columns:1.3fr 0.8fr 1fr 1fr; gap:40px; padding-bottom:60px; border-bottom:1px solid rgba(244,235,216,.1); }
+.footer-brand .logo .mark{ font-size:26px; }
+.footer-brand p{ font-size:14px; margin-top:16px; max-width:30ch; color:rgba(244,235,216,.6); }
+.footer-social{ display:flex; gap:10px; margin-top:22px; }
+.footer-social a{
+  width:38px; height:38px; border-radius:50%; border:1px solid rgba(244,235,216,.18); display:flex; align-items:center; justify-content:center;
+  transition:all .3s var(--ease);
+}
+.footer-social a:hover{ background:var(--gold-500); border-color:var(--gold-500); }
+.footer-social svg{ width:16px; height:16px; color:var(--gold-300); transition:color .3s var(--ease); }
+.footer-social a:hover svg{ color:var(--charcoal-950); }
+
+.footer-col h5{ font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--cream-50); margin-bottom:20px; }
+.footer-col ul{ display:flex; flex-direction:column; gap:12px; }
+.footer-col a{ font-size:14px; transition:color .3s var(--ease); }
+.footer-col a:hover{ color:var(--gold-300); }
+.footer-col .addr{ font-size:14px; line-height:1.7; }
+
+.newsletter-form{ display:flex; gap:0; margin-top:6px; border-radius:100px; overflow:hidden; border:1px solid rgba(244,235,216,.2); }
+.newsletter-form input{
+  flex:1; background:transparent; border:0; padding:13px 16px; font-size:13.5px; color:var(--cream-50);
+}
+.newsletter-form input::placeholder{ color:rgba(244,235,216,.4); }
+.newsletter-form button{ background:var(--gold-500); color:var(--charcoal-950); padding:0 18px; font-weight:800; font-size:13px; }
+.newsletter-note{ font-size:11.5px; margin-top:10px; color:rgba(244,235,216,.45); }
+.newsletter-success{ font-size:12.5px; color:var(--gold-300); margin-top:10px; display:none; }
+.newsletter-success.show{ display:block; }
+
+.footer-bottom{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px; padding:26px 0; font-size:12.5px; color:rgba(244,235,216,.45); }
+.footer-bottom a{ color:rgba(244,235,216,.45); }
+.footer-bottom a:hover{ color:var(--gold-300); }
+
+/* back to top */
+#totop{
+  position:fixed; right:24px; bottom:24px; z-index:500; width:48px; height:48px; border-radius:50%;
+  background:var(--charcoal-950); border:1px solid var(--glass-border); display:flex; align-items:center; justify-content:center;
+  opacity:0; visibility:hidden; transform:translateY(10px); transition:all .4s var(--ease);
+}
+#totop.show{ opacity:1; visibility:visible; transform:translateY(0); }
+#totop svg{ width:18px; height:18px; color:var(--gold-300); }
+#totop:hover{ background:var(--gold-500); }
+#totop:hover svg{ color:var(--charcoal-950); }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width:1080px){
+  .menu-grid{ grid-template-columns:repeat(3,1fr); }
+  .footer-grid{ grid-template-columns:1fr 1fr; }
+  .masonry{ columns:3 200px; }
+}
+@media (max-width:980px){
+  .nav-links{ display:none; }
+  .nav-toggle{ display:flex; }
+  .about-grid{ grid-template-columns:1fr; }
+  .about-visual{ order:-1; max-width:420px; margin-inline:auto; aspect-ratio:1/0.85; }
+  .why-grid{ grid-template-columns:repeat(2,1fr); }
+  .sig-grid{ grid-template-columns:1fr; }
+  .reserve-wrap{ grid-template-columns:1fr; }
+  .loc-grid{ grid-template-columns:1fr; }
+  .loc-map{ min-height:320px; }
+  .loc-map iframe{ min-height:320px; }
+}
+@media (max-width:760px){
+  .menu-grid{ grid-template-columns:repeat(2,1fr); }
+  .hero-stats{ grid-template-columns:1fr; max-width:280px; }
+  .masonry{ columns:2 160px; }
+  .form-row{ grid-template-columns:1fr; }
+  .footer-grid{ grid-template-columns:1fr; gap:34px; }
+}
+@media (max-width:520px){
+  .menu-grid{ grid-template-columns: 1fr; gap:14px; }
+  .why-grid{ grid-template-columns:1fr; }
+  .about-chips{ grid-template-columns:1fr; }
+  .hero-ctas{ flex-direction:column; width:100%; }
+  .hero-ctas .btn{ width:100%; }
+  .dish-card .plate{ width:90px; height:90px; }
+  .masonry{ columns:2 130px; column-gap:12px; }
+  .g-item{ margin-bottom:12px; }
+}
+@media (max-width: 400px){
+  .hero-stats{
+    max-width: 100%;
+    padding-inline: 12px;
+  }
+}
+</style>
+</head>
+<body>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-mark">PHD</div>
+  <div class="loader-bar"></div>
+</div>
+<div id="progress"></div>
+
+<a href="#main" class="visually-hidden" style="position:absolute;left:-9999px;top:0;background:#C9A24B;color:#150F0A;padding:10px 16px;z-index:2000;border-radius:8px;">Skip to content</a>
+
+<!-- ============== NAVBAR ============== -->
+<header id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="logo" aria-label="PHD Restaurant home">
+      <span class="mark">PHD</span>
+      <span class="sub">Restaurant</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#hero">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#location">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="#reserve" class="btn btn-gold btn-sm" style="display:none" id="nav-reserve-desktop">Reserve Table</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <a href="#hero">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#location">Contact</a>
+  <a href="#reserve" class="btn btn-gold" style="margin-top:10px;">Reserve a Table</a>
+</div>
+
+<main id="main">
+
+<!-- ============== HERO ============== -->
+<section id="hero">
+  <div class="container hero-inner reveal">
+    <p class="eyebrow">FINE DINING · PORT HARCOURT, GRA</p>
+    <h1>Exceptional <em>Dining</em> Experience in Port&nbsp;Harcourt</h1>
+    <p class="lede">Taste unforgettable flavors crafted with passion and served with excellence.</p>
+    <div class="hero-ctas">
+      <a href="#menu" class="btn btn-gold">View Menu</a>
+      <a href="#reserve" class="btn btn-ghost">Reserve a Table</a>
+    </div>
+  </div>
+
+  <div class="hero-stats reveal">
+    <div class="stat-card glass-card">
+      <span class="num">4.8★</span>
+      <span class="lbl">Customer Rating</span>
+    </div>
+    <div class="stat-card glass-card">
+      <span class="num">Daily</span>
+      <span class="lbl">Open Every Day</span>
+    </div>
+    <div class="stat-card glass-card">
+      <span class="num">Dine&nbsp;&amp;&nbsp;Go</span>
+      <span class="lbl">Dine-In &amp; Delivery</span>
+    </div>
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="dot-track"></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>JOLLOF RICE — SUYA BEEF &amp; CHICKEN — EGUSI SOUP — PEPPER SOUP — BUTTERFLY PRAWNS — SEAFOOD PASTA — GRILLED CROAKER — SHAWARMA — </span>
+    <span>JOLLOF RICE — SUYA BEEF &amp; CHICKEN — EGUSI SOUP — PEPPER SOUP — BUTTERFLY PRAWNS — SEAFOOD PASTA — GRILLED CROAKER — SHAWARMA — </span>
+  </div>
+</div>
+
+<!-- ============== ABOUT ============== -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-copy reveal">
+      <p class="eyebrow">Our Story</p>
+      <h2>A Table Set With Intention</h2>
+      <p>Tucked into the heart of GRA, PHD Restaurant brings the warmth of Nigerian home cooking together with the polish of continental fine dining, under one roof. Every plate — from a slow-simmered pot of egusi to a tableside-finished seafood pasta — is built on the same idea: food this good deserves a room that matches it.</p>
+      <p>Our kitchen moves between two worlds without compromise: native soups thickened the traditional way, suya rubbed with hand-mixed spice, and continental classics plated with restraint. It's a menu built for guests who want it all, served properly.</p>
+      <div class="about-chips">
+        <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.6-9.3-9C1.2 8.7 2.6 5 6.2 5c2 0 3.4 1.1 4 2.1.6-1 2-2.1 4-2.1 3.6 0 5 3.7 3.5 7-2.3 4.4-9.7 9-9.7 9Z"/></svg> Fine Dining</div>
+        <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c0 6-4 7-4 12a4 4 0 0 0 8 0c0-5-4-6-4-12Z"/></svg> Fresh Ingredients</div>
+        <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 13l4 4L19 7"/></svg> Exceptional Service</div>
+        <div class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg> Comfortable Setting</div>
+      </div>
+    </div>
+
+    <div class="about-visual reveal">
+      <div class="about-frame">
+        <div class="plate tone-jollof about-plate-1"><span class="plate-label">Jollof<br>Rice</span></div>
+        <div class="plate tone-pepper about-plate-2"><span class="plate-label">Pepper<br>Soup</span></div>
+        <div class="about-badge glass-card">
+          <span class="num">10+</span>
+          <span class="txt">Years of culinary craft in Port Harcourt</span>
+        </div>
+        <div class="about-tag glass-card">17 Apara Rd, GRA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WHY CHOOSE US ============== -->
+<section id="why">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Why PHD</p>
+      <h2>The Details We Don't Compromise On</h2>
+      <p>Six commitments that show up on every plate and every visit, whether you're staying for the evening or grabbing dinner to go.</p>
+    </div>
+    <div class="why-grid reveal-stagger">
+      <div class="why-card reveal" style="--i:0">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c0 6-4 7-4 12a4 4 0 0 0 8 0c0-5-4-6-4-12Z"/></svg></div>
+        <h3>Fresh Ingredients</h3>
+        <p>Produce, herbs and proteins sourced daily — nothing sits longer than it should before it reaches your table.</p>
+      </div>
+      <div class="why-card reveal" style="--i:1">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 20h12M8 20V11a4 4 0 0 1 8 0v9M5 11c0-4 3-8 7-8s7 4 7 8"/></svg></div>
+        <h3>Professional Chefs</h3>
+        <p>A kitchen team trained across both native Nigerian technique and continental craft, working the same pass.</p>
+      </div>
+      <div class="why-card reveal" style="--i:2">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div>
+        <h3>Fast Service</h3>
+        <p>Attentive, well-timed service — quick when you're in a hurry, unhurried when you'd rather linger.</p>
+      </div>
+      <div class="why-card reveal" style="--i:3">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 22h8M12 17v5M5 3h14l-1 6a6 6 0 0 1-12 0L5 3Z"/></svg></div>
+        <h3>Elegant Dining</h3>
+        <p>A room designed for the occasion — warm lighting, comfortable seating, and a setting worth dressing up for.</p>
+      </div>
+      <div class="why-card reveal" style="--i:4">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l1 13H5L6 8ZM9 8a3 3 0 0 1 6 0"/></svg></div>
+        <h3>Takeout Available</h3>
+        <p>Every dish on the menu, packed to travel well — order ahead and skip the wait.</p>
+      </div>
+      <div class="why-card reveal" style="--i:5">
+        <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17h4V7H3v10ZM7 17h7v-5h3l3 4v1h-2M7 17a2 2 0 1 0 4 0M16 17a2 2 0 1 0 4 0"/></svg></div>
+        <h3>Delivery Service</h3>
+        <p>Hot, well-packaged delivery across Port Harcourt — for nights when the table comes to you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FEATURED MENU ============== -->
+<section id="menu">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">From The Kitchen</p>
+      <h2>A Menu Built Across Two Worlds</h2>
+      <p>Continental favourites and native classics, plated with the same care. Filter by craving.</p>
+    </div>
+
+    <div class="menu-filters reveal" role="tablist" aria-label="Menu categories">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="breakfast">Breakfast</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="african">African Dishes</button>
+      <button class="filter-btn" data-filter="pastas">Pastas</button>
+      <button class="filter-btn" data-filter="chicken">Chicken</button>
+      <button class="filter-btn" data-filter="fries">Fries</button>
+      <button class="filter-btn" data-filter="beef">Beef</button>
+      <button class="filter-btn" data-filter="grills">Grills</button>
+      <button class="filter-btn" data-filter="prawns">Prawns</button>
+      <button class="filter-btn" data-filter="rice">Rice</button>
+      <button class="filter-btn" data-filter="burgers">Burgers & Sandwich</button>
+      <button class="filter-btn" data-filter="sides">Sides</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <article class="dish-card reveal" data-cat="breakfast">
+        <!-- <div class="plate tone-breakfast"><span class="plate-label">Tomato &<br>Egg Sauce</span></div> -->
+        <img src="images/Our yam and egg sauce is ready.jfif" alt="Tomato & Egg Sauce" class="dish-image">
+        <h3>Tomato & Egg Sauce</h3>
+        <p>Tomato, egg, green pepper, onions, pepper sausage, served with yam, plantain or sweet potato.</p>
+        <div class="price">₦7,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Tomato%20%26%20Egg%20Sauce%20-%20%E2%82%A67%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="breakfast">
+        <!-- <div class="plate tone-breakfast"><span class="plate-label">English<br>Breakfast</span></div> -->
+        <img src="images/Delicious hot dog in a sesame seed bun with mustard, cheese, and lettuce on a white background_.jfif" alt="delicious hot dog " class="dish-image">
+        <h3>English Breakfast</h3>
+        <p>Irish potato, hotdogs, green pepper, onion, tomato, turkey ham or bacon, butter, baked beans, omelette.</p>
+        <div class="price">₦8,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20English%20Breakfast%20-%20%E2%82%A68%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="breakfast">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-cream"><span class="plate-label">PHD Special<br>Breakfast</span></div> -->
+        <img src="images/2af6916c-18af-4c8d-95f4-48e619586da1.jpeg" alt="" class="dish-image">
+        <h3>PHD Special Breakfast</h3>
+        <p>Eggs, minced meat, mozzarella, green pepper, onion, tomato, turkey ham, naan bread, tea or coffee, two hotdogs, hot chilli sauce.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20PHD%20Special%20Breakfast%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Spring Rolls<br>Vegetables</span></div> -->
+        <img src="images/Vegetarian Spring Rolls Recipe (Vegan) - Cubes N Juliennes.jfif" alt="spring rolls vegetables" class="dish-image">
+        <h3>Spring Rolls (Vegetables)</h3>
+        <p>Cabbage, carrots, leek, green pepper, onions, pepper, sesame oil. (4 pcs)</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Spring%20Rolls%20%28Vegetables%29%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Samosa<br>Beef</span></div> -->
+         <img src="https://i.pinimg.com/1200x/03/3d/93/033d93482ba224707df1995b818a95cf.jpg" alt="samosa beef" class="dish-image">
+        <h3>Samosa (Beef)</h3>
+        <p>Minced beef, carrots and onions.</p>
+        <div class="price">₦5,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Samosa%20%28Beef%29%20-%20%E2%82%A65%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Peppered<br>Beef</span></div> -->
+         <img src="https://i.pinimg.com/736x/21/79/75/217975cc19a613409e0d5f882e1c06bd.jpg" alt="Peppered Beef" class="dish-image">
+        <h3>Peppered Beef</h3>
+        <p>Fried beef with hot chilli sauce and veggies.</p>
+        <div class="price">₦7,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Peppered%20Beef%20-%20%E2%82%A67%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Peppered Chicken<br>Wings</span></div> -->
+         <img src="https://i.pinimg.com/736x/f6/8a/2e/f68a2eb01b0b4111910eb44e59e7fc93.jpg" alt="Peppered Chicken Wings" class="dish-image">
+        <h3>Peppered Chicken Wings</h3>
+        <p>Marinated chicken wings, battered and fried, served without chilli sauce. (16 pcs)</p>
+        <div class="price">₦10,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Peppered%20Chicken%20Wings%20-%20%E2%82%A610%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-suya"><span class="plate-label">BBQ Chicken<br>Wings</span></div> -->
+         <img src="images/honey-bbq-chicken-wing-sauce.jpg" alt="BBQ Chicken Wings" class="dish-image">
+        <h3>BBQ Chicken Wings</h3>
+        <p>Marinated chicken wings, battered and fixed with BBQ sauce.</p>
+        <div class="price">₦8,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20BBQ%20Chicken%20Wings%20-%20%E2%82%A68%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-cream"><span class="plate-label">Garlic<br>Bread</span></div> -->
+        <img src="images/garlic bread.jpg" alt="garlic bread" class="dish-image">
+        <h3>Garlic Bread</h3>
+        <p>Garlic paste with six pieces of submarine bread and dry oregano.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Garlic%20Bread%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Chicken<br>Nuggets</span></div> -->
+        <img src="https://www.volg.ch/fileadmin/_processed_/e/0/csm_recipe_4477_e1e4f984b8.jpg" alt="chicken nuggets" class="dish-image">
+        <h3>Chicken Nuggets</h3>
+        <p>Minced chicken, battered, fried and served with cocktail sauce.</p>
+        <div class="price">₦8,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20Nuggets%20-%20%E2%82%A68%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-prawn"><span class="plate-label">Butterfly<br>Prawns</span></div> -->
+        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKqnXxGhiKciCYuwG8RGEfb4N4Czm3BOclvasxbe6CGkqCLA2S" alt="butterly prawns" class="dish-image">
+        <h3>Butterfly Prawns</h3>
+        <p>Tiger prawns battered and fried, served with cocktail sauce.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Butterfly%20Prawns%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="starters">
+        <!-- <div class="plate tone-breakfast"><span class="plate-label">Omelette<br>Spanish</span></div> -->
+        <img src="https://www.ramonascuisine.com/wp-content/uploads/spanish-tortilla.jpg" alt="omelette spanish" class="dish-image">
+        <h3>Omelette Spanish</h3>
+        <p>Scrambled eggs / sunny side up / omelette, served with veggie, butter and toast bread.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Omelette%20Spanish%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="african">
+        <!-- <div class="plate tone-egusi"><span class="plate-label">Isi<br>Ewu</span></div> -->
+        <img src="https://cdn.guardian.ng/wp-content/uploads/2024/01/Nkwobi-spicy-cow-leg.jpg" alt="isi ewu" class="dish-image">
+        <h3>Isi Ewu</h3>
+        <p>Traditional spiced goat head delicacy.</p>
+        <div class="price">₦10,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Isi%20Ewu%20-%20%E2%82%A610%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="african">
+        <!-- <div class="plate tone-egusi"><span class="plate-label">Pomo &<br>Stew</span></div> -->
+        <img src="https://naijahome.food/wp-content/uploads/2025/09/Nigerian-Peppered-Kpomo-Sauce-Nigeria-Food-Buka-Stew-Nigeria-Soup-Calabar-Chef-Native-Soup-naija-home-food-Lagos-personal-chef-Ama-Cuisine-Ecstasy-Foods-819x1024.jpg" alt="pomo and stew" class="dish-image">
+        <h3>Pomo & Stew</h3>
+        <p>Cow skin simmered in rich native stew.</p>
+        <div class="price">₦5,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Pomo%20%26%20Stew%20-%20%E2%82%A65%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="african">
+        <!-- <div class="plate tone-egusi"><span class="plate-label">Nkwobi</span></div> -->
+        <img src="https://www.allnigerianrecipes.com/wp-content/uploads/2019/03/nkwobi.jpg" alt="nkwobi" class="dish-image">
+        <h3>Nkwobi</h3>
+        <p>Spiced cow foot delicacy in palm oil sauce.</p>
+        <div class="price">₦5,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Nkwobi%20-%20%E2%82%A65%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="african">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Peppered<br>Beef</span></div> -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18L3QxnNsOBXqZDgjYe329gp0KI1o9tKv5g&s" alt="peppered beef " class="dish-image">
+        <h3>Peppered Beef</h3>
+        <p>Fried beef tossed in hot pepper sauce.</p>
+        <div class="price">₦5,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Peppered%20Beef%20-%20%E2%82%A65%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="african">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Peppered Cow<br>Leg</span></div> -->
+        <img src="https://naijahome.food/wp-content/uploads/2025/09/Nigerian-Peppered-Cowleg-Sauce-Nigeria-Food-Buka-Stew-Nigeria-Soup-Calabar-Chef-Native-Soup-naija-home-food-Lagos-personal-chef-Ama-Cuisine-Ecstasy-Foods.jpg" alt="peppered cow leg" class="dish-image">
+        <h3>Peppered Cow Leg</h3>
+        <p>Cow leg tossed in hot pepper sauce.</p>
+        <div class="price">₦5,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Peppered%20Cow%20Leg%20-%20%E2%82%A65%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="african">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Peppered<br>Chicken</span></div> -->
+        <img src="https://sisijemimah.com/wp-content/uploads/2015/07/image70.jpg" alt="peppered chicken " class="dish-image">
+        <h3>Peppered Chicken</h3>
+        <p>Chicken tossed in hot pepper sauce.</p>
+        <div class="price">₦7,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Peppered%20Chicken%20-%20%E2%82%A67%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="pastas">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-pasta"><span class="plate-label">Mariana and Creamy<br>Sea Food Pasta</span></div> -->
+        <img src="https://img.magnific.com/free-photo/penne-pasta-tomato-sauce-with-chicken-tomatoes-wooden-table_2829-19744.jpg?semt=ais_hybrid&w=740&q=80" alt="pastas" class="dish-image">
+        <h3>Mariana and Creamy Sea Food Pasta</h3>
+        <p>Prawns, calamari, fish fillet, mariana creme, carrots, onions, green pepper, lemon zest, basil leaves, with mozzarella chips.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Mariana%20and%20Creamy%20Sea%20Food%20Pasta%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="pastas">
+        <!-- <div class="plate tone-pasta"><span class="plate-label">Pasta<br>Bolognese</span></div> -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHe0jF12JOMJBRdv93DiE83F59KRjPM6jlHQ&s" alt="pasta bolognese" class="dish-image">
+        <h3>Pasta Bolognese</h3>
+        <p>Minced meat with onions, carrots, celery, tomatoes and milk, blended in a ragu sauce.</p>
+        <div class="price">₦12,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Pasta%20Bolognese%20-%20%E2%82%A612%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="pastas">
+        <!-- <div class="plate tone-jollof"><span class="plate-label">Nigerian Jollof<br>Noodles</span></div> -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIwUHwA-ziCfBE--xNy3BSSYKuaFbLjlqqqg&s" alt="nigerian jollof noodles" class="dish-image">
+        <h3>Nigerian Jollof Noodles</h3>
+        <p>Tomato sauce, chopped beef and veggies, served with plantain and chicken.</p>
+        <div class="price">₦10,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Nigerian%20Jollof%20Noodles%20-%20%E2%82%A610%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="pastas">
+        <!-- <div class="plate tone-prawn"><span class="plate-label">Thai Prawns<br>Noodles</span></div> -->
+         <img src="https://www.cookingwithnart.com/wp-content/uploads/2019/07/Goong-Ob-Woonsen-10.jpg" alt="thai prawns noodles" class="dish-image">
+        <h3>Thai Prawns Noodles</h3>
+        <p>Shrimps, hot chilli, onions, green pepper, carrots, sesame oil and pepper.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Thai%20Prawns%20Noodles%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="pastas">
+        <!-- <div class="plate tone-pasta"><span class="plate-label">Spicy Beef<br>Noodles</span></div> -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2kwDzmZh6syB4KVNRzRTggokoyeCl8xFNjg&s" alt="spicy beef noodles" class="dish-image">
+        <h3>Spicy Beef Noodles</h3>
+        <p>Shredded beef, green pepper, onion, carrots, sesame oil and pepper.</p>
+        <div class="price">₦10,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Spicy%20Beef%20Noodles%20-%20%E2%82%A610%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="pastas">
+        <!-- <div class="plate tone-pasta"><span class="plate-label">Chicken and<br>Prawn Alfredo</span></div> -->
+        <img src="https://i.pinimg.com/1200x/a0/3e/0e/a03e0ee1af2eafca989fcd54fa0030c0.jpg" alt="chickenn and prawn alfredo" class="dish-image">
+        <h3>Chicken and Prawn Alfredo</h3>
+        <p>Creamy alfredo sauce with chicken and prawns.</p>
+        <div class="price">₦ <small>PRICE ON REQUEST</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20and%20Prawn%20Alfredo%20%28price%20on%20request%29" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="chicken">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-jollof"><span class="plate-label">Roasted<br>Chicken</span></div> -->
+        <img src="https://i.pinimg.com/736x/fe/f6/23/fef623e7db560a3fc8676cd69ebd1572.jpg" alt="roasted chicken" class="dish-image">
+        <h3>Roasted Chicken</h3>
+        <p>Half chicken grilled, served with coleslaw and chips or any side of choice.</p>
+        <div class="price">₦12,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Roasted%20Chicken%20-%20%E2%82%A612%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="chicken">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Chicken Cordon<br>Bleu</span></div> -->
+        <img src="https://i.pinimg.com/1200x/c8/d8/54/c8d85468e26227792b62fe39839ed6e5.jpg" alt="chicken cordon bleu" class="dish-image">
+        <h3>Chicken Cordon Bleu</h3>
+        <p>Ham, cheese, mozzarella, battered and fried, served with mushroom sauce and side of choice.</p>
+        <div class="price">₦12,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20Cordon%20Bleu%20-%20%E2%82%A612%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="chicken">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Chicken<br>Escalope</span></div> -->
+        <img src="https://www.afamilyfeast.com/wp-content/uploads/2015/02/chicken-escalope-with-mushroom-sauce.jpg" alt="chicken escalope" class="dish-image">
+        <h3>Chicken Escalope</h3>
+        <p>Chicken fillet, battered and fried, served with mushroom sauce and any side of choice.</p>
+        <div class="price">₦12,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20Escalope%20-%20%E2%82%A612%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="chicken">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Chicken Peri<br>Peri</span></div> -->
+        <img src="https://i.pinimg.com/236x/7d/99/06/7d99064c98ffe1c16c448a44b58fb08a.jpg" alt="peri peri chicken" class="dish-image">
+        <h3>Chicken Peri Peri</h3>
+        <p>Tasty marinated chicken served in tomato stew sauce with side of choice.</p>
+        <div class="price">₦8,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20Peri%20Peri%20-%20%E2%82%A68%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-cream"><span class="plate-label">Yam<br>Chips</span></div> -->
+        <img src="https://i.pinimg.com/736x/5f/f1/f9/5ff1f90441c35eddfe9f40f0286014a0.jpg" alt="yam chips " class="dish-image">
+        <h3>Yam Chips</h3>
+        <p>Golden fried yam chips.</p>
+        <div class="price">₦3,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Yam%20Chips%20-%20%E2%82%A63%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-cream"><span class="plate-label">Chips</span></div> -->
+        <img src="https://i.pinimg.com/736x/78/ed/a8/78eda88e593d3e656b4e27363b30f521.jpg" alt="potato chips" class="dish-image">
+        <h3>Chips</h3>
+        <p>Classic fried potato chips.</p>
+        <div class="price">₦3,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chips%20-%20%E2%82%A63%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-jollof"><span class="plate-label">Jollof<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/736x/fc/6c/cf/fc6ccf6314f207173840e9e368cc20b0.jpg" alt="Jollof Rice" class="dish-image">
+        <h3>Jollof Rice</h3>
+        <p>Smoky, slow-cooked Nigerian jollof rice.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Jollof%20Rice%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Coconut<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/736x/51/d3/eb/51d3eb0dfe03e2cb6e3711e636a1fa3d.jpg" alt="cocunut rice" class="dish-image">
+        <h3>Coconut Rice</h3>
+        <p>Fragrant rice cooked in coconut milk.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Coconut%20Rice%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Steamed<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/1200x/a0/2e/6e/a02e6e00b31b3e5384b5ba41adc1ca46.jpg" alt="steamed rice" class="dish-image">
+        <h3>Steamed Rice</h3>
+        <p>Plain steamed white rice.</p>
+        <div class="price">₦3,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Steamed%20Rice%20-%20%E2%82%A63%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Fish<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/736x/59/9d/7b/599d7bb819027a162a252a35b3977e67.jpg" alt="fish rice" class="dish-image">
+        <h3>Fish Rice</h3>
+        <p>Rice cooked with fish for extra flavour.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Fish%20Rice%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="fries">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Fried<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/1200x/4c/c7/9f/4cc79f76b53e00505c9facf01811f952.jpg" alt="fried rice" class="dish-image">
+        <h3>Fried Rice</h3>
+        <p>Classic Nigerian-style fried rice with vegetables.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Fried%20Rice%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="beef">
+        <!-- <div class="plate tone-charcoal"><span class="plate-label">Pepper Steak<br>Sauce</span></div> -->
+        <img src="https://i.pinimg.com/736x/13/65/f1/1365f14cfa9f12285539d7d2baa9388d.jpg" alt="pepper steak sauce" class="dish-image">
+        <h3>Pepper Steak Sauce</h3>
+        <p>Black pepper, mustard, brandy, white wine and brown sauce, served with veggies and choice of side.</p>
+        <div class="price">₦13,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Pepper%20Steak%20Sauce%20-%20%E2%82%A613%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="beef">
+        <!-- <div class="plate tone-charcoal"><span class="plate-label">Mushroom Sauce<br>Steak</span></div> -->
+        <img src="https://i.pinimg.com/736x/a9/0f/5c/a90f5c27467294e11f823675ad1aca5b.jpg" alt="mushroom sauce steak" class="dish-image">
+        <h3>Mushroom Sauce (Steak)</h3>
+        <p>Bechamel sauce, mushroom and creme, served with veggie and choice of side.</p>
+        <div class="price">₦13,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Mushroom%20Sauce%20%28Steak%29%20-%20%E2%82%A613%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="beef">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-charcoal"><span class="plate-label">Beef<br>Stragnoff</span></div> -->
+        <img src="https://i.pinimg.com/736x/86/b7/c3/86b7c35a761412f56eb932e2a2c70145.jpg" alt="beef stragnoff" class="dish-image">
+        <h3>Beef Stragnoff</h3>
+        <p>Shredded beef, mushroom, creme, veggie, beef broth and soy sauce.</p>
+        <div class="price">₦17,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Beef%20Stragnoff%20-%20%E2%82%A617%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="beef">
+        <!-- <div class="plate tone-charcoal"><span class="plate-label">Beef<br>Gollage</span></div> -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwIvCnyvIK50-IqtXv8_lSIlEZFZgd41Q7sg&s" alt="beef gollage" class="dish-image">
+        <h3>Beef Gollage</h3>
+        <p>Tomato puree, pepper, onion, garlic, green pepper and carrots.</p>
+        <div class="price">₦13,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Beef%20Gollage%20-%20%E2%82%A613%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="grills">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Bole</span></div> -->
+        <img src="https://i.pinimg.com/1200x/b1/c2/2b/b1c22b7166f940ee1b8fa124540ee95b.jpg" alt="bole" class="dish-image">
+        <h3>Bole</h3>
+        <p>Plantain, yam or sweet potato served with mackerel and spicy bole sauce.</p>
+        <div class="price">₦ <small>PRICE ON REQUEST</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Bole%20%28price%20on%20request%29" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="grills">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-suya"><span class="plate-label">Suya Beef<br>& Chicken</span></div> -->
+         <img src="https://i.pinimg.com/736x/2a/91/ff/2a91ff771f4e34d9d5932adba84ab2ba.jpg" alt="suya" class="dish-image">
+        <h3>Suya Beef & Chicken</h3>
+        <p>Hand-skewered, grilled to order over open flame.</p>
+        <div class="price">₦2,000 <small>/ PERSON</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Suya%20Beef%20%26%20Chicken%20-%20%E2%82%A62%2C000%20%2F%20Person" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="grills">
+        <!-- <div class="plate tone-prawn"><span class="plate-label">Grilled Croaker<br>Fish</span></div> -->
+         <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjjONsKDGjKIydTAKP87yvk7L4uqkF18kKjtxVhPH2SOxews8Q" alt="grilled croaker fish" class="dish-image">
+        <h3>Grilled Croaker Fish</h3>
+        <p>Marinated croaker served with Mexican sauce, coleslaw and chips.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Grilled%20Croaker%20Fish%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="grills">
+        <!-- <div class="plate tone-prawn"><span class="plate-label">Grilled Tiger<br>Prawns</span></div> -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_LbQYR0jddEMWyETPL0jWZzwAXH9qADCxlA&s" alt="grilled tiger prawns" class="dish-image">
+        <h3>Grilled Tiger Prawns</h3>
+        <p>Marinated and grilled to well done, served with chilli sauce or any side dish.</p>
+        <div class="price">₦ <small>PRICE ON REQUEST</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Grilled%20Tiger%20Prawns%20%28price%20on%20request%29" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="prawns">
+        <!-- <div class="plate tone-prawn"><span class="plate-label">Spicy Prawns<br>Chilli Sauce</span></div> -->
+         <img src="https://cdn-akamai.lkk.com/-/media/chilli-garlic-prawns-600x465/sachie_s-kitchen-series-2_recipe_hong-kong_11.jpg?h=6389&iar=0&w=8245&hash=7B3C5F3C87C4D65838A92D13CA4EC1E0" alt="spicy prawns chilli sauce" class="dish-image">
+        <h3>Spicy Prawns Chilli Sauce</h3>
+        <p>Garlic, ginger, chilli pepper, green pepper, onion, sesame oil and oyster sauce.</p>
+        <div class="price">₦ <small>PRICE ON REQUEST</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Spicy%20Prawns%20Chilli%20Sauce%20%28price%20on%20request%29" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="rice">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-prawn"><span class="plate-label">Seafood Special<br>Fried Rice</span></div> -->
+        <img src="https://i.pinimg.com/736x/81/e7/c4/81e7c4d0745577e208003553ba1cbbb5.jpg" alt="seafood special fried rice" class="dish-image">
+        <h3>Seafood Special Fried Rice</h3>
+        <p>Carrots, onions, green pepper, leek, basmati rice, sesame oil, calamari, shrimps and fish fillet.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Seafood%20Special%20Fried%20Rice%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="rice">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Special Egg<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/736x/e1/58/4b/e1584bf785fabc13b8e21810d04d5d00.jpg" alt="Special egg rice" class="dish-image">
+        <h3>Special Egg Rice</h3>
+        <p>Eggs and stir-fry veggies, served with chicken.</p>
+        <div class="price">₦8,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Special%20Egg%20Rice%20-%20%E2%82%A68%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="rice">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Special Rice Beef<br>& Chicken</span></div> -->
+        <img src="https://i.pinimg.com/1200x/32/72/bf/3272bf3fea3079563e4adf394f4920f2.jpg" alt="Special rice beef and chicken" class="dish-image">
+        <h3>Special Rice Beef & Chicken</h3>
+        <p>Carrots, onions, green pepper, leek, basmati rice, sesame oil, shredded beef or chicken.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Special%20Rice%20Beef%20%26%20Chicken%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="rice">
+        <!-- <div class="plate tone-rice"><span class="plate-label">Jambalaya<br>Rice</span></div> -->
+        <img src="https://i.pinimg.com/736x/92/c9/22/92c9225398d05e9dd77ebcee098d426b.jpg" alt="jambalaya rice" class="dish-image">
+        <h3>Jambalaya Rice</h3>
+        <p>Tomato, green pepper, basmati rice, hot dog, shrimps and chicken wings.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Jambalaya%20Rice%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">Burger</span></div> -->
+        <img src="https://i.pinimg.com/736x/20/90/73/20907363272f241cc83c0cdbdbf75148.jpg" alt="burger with fries" class="dish-image">
+        <h3>Burger</h3>
+        <p>Patties served with chips and coleslaw.</p>
+        <div class="price">₦9,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Burger%20-%20%E2%82%A69%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">Chicken<br>Burger</span></div> -->
+        <img src="https://i.pinimg.com/1200x/de/44/e7/de44e7f1511bc9fb38b13a591a12508b.jpg" alt="chicken burger" class="dish-image">
+        <h3>Chicken Burger</h3>
+        <p>Chicken served with chips and coleslaw.</p>
+        <div class="price">₦9,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20Burger%20-%20%E2%82%A69%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <span class="tag-popular">Popular</span>
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">PHD Double<br>Decker</span></div> -->
+        <img src="https://i.pinimg.com/736x/74/97/c4/7497c4018557971d9793498de68e401a.jpg" alt="PHD Double decker" class="dish-image">
+        <h3>PHD Double Decker</h3>
+        <p>Served with coleslaw, chips, avocado and cheese bacon.</p>
+        <div class="price">₦18,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20PHD%20Double%20Decker%20-%20%E2%82%A618%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">Steak<br>Sandwich</span></div> -->
+        <img src="https://i.pinimg.com/736x/37/42/80/374280eaa7d405b4c14dd09be19eca2e.jpg" alt="steak sandwhich" class="dish-image">
+        <h3>Steak Sandwich</h3>
+        <p>Shredded beef, mushroom, green pepper, HP sauce, mustard, white wine, mozzarella cheese, submarine bread.</p>
+        <div class="price">₦11,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Steak%20Sandwich%20-%20%E2%82%A611%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">Chicken<br>Shawarma</span></div> -->
+        <img src="https://i.pinimg.com/1200x/10/a2/4d/10a24de2273cadcb414bef63cba47be8.jpg" alt="chicken sharwarma" class="dish-image">
+        <h3>Chicken Shawarma</h3>
+        <p>Shredded chicken, tatar sauce, hot dogs, chilli pepper, coleslaw and naan bread.</p>
+        <div class="price">₦6,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Chicken%20Shawarma%20-%20%E2%82%A66%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">Vegetarian<br>Shawarma</span></div> -->
+        <img src="https://i.pinimg.com/236x/62/48/05/624805af718bc3587c991d03bc04f3ac.jpg" alt="vegeterian sharwarma" class="dish-image">
+        <h3>Vegetarian Shawarma</h3>
+        <p>Cabbage, carrots, green pepper, tomato, sesame oil, garlic and ginger garlic sauce.</p>
+        <div class="price">₦6,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Vegetarian%20Shawarma%20-%20%E2%82%A66%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="burgers">
+        <!-- <div class="plate tone-shawarma"><span class="plate-label">Beef<br>Shawarma</span></div> -->
+        <img src="https://i.pinimg.com/1200x/dd/63/17/dd631733b46f94bfad2c08bd8d410435.jpg" alt="beef sharwarma" class="dish-image">
+        <h3>Beef Shawarma</h3>
+        <p>Shredded beef with veggies, tatar sauce, mushroom and chilli pepper.</p>
+        <div class="price">₦6,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Beef%20Shawarma%20-%20%E2%82%A66%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="sides">
+        <!-- <div class="plate tone-cream"><span class="plate-label">Baked Potato Potato<br>Al Forno</span></div> -->
+        <img src="https://i.pinimg.com/1200x/3c/b2/25/3cb22573587fe74a66951d1af2d0d2bf.jpg" alt="Baked Potato" class="dish-image">
+        <h3>Baked Potato </h3>
+        <p>Onion, Irish potato, white wine and cinnamon powder.</p>
+        <div class="price">₦4,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Baked%20Potato%20%28Potato%20Al%20Forno%29%20-%20%E2%82%A64%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+      <article class="dish-card reveal" data-cat="sides">
+        <!-- <div class="plate tone-cream"><span class="plate-label">Mashed<br>Potato</span></div> -->
+        <img src="https://i.pinimg.com/736x/f0/5b/44/f05b447799924069907a8ee074b0f676.jpg" alt="mashed potatoes" class="dish-image">
+        <h3>Mashed Potato</h3>
+        <p>Bread, mashed Irish potato, nutmeg, pepper, creme and cinnamon.</p>
+        <div class="price">₦9,500 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Mashed%20Potato%20-%20%E2%82%A69%2C500" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </article>
+
+    </div>
+
+    <div class="menu-cta reveal">
+      <a href="#reserve" class="btn btn-outline-dark">Reserve a Table to Taste the Full Menu</a>
+      <p>Prices shown in Nigerian Naira (₦) and subject to change.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============== SIGNATURE / GALAXY EXECUTIVE ============== -->
+<section id="signature" class="dark">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Signature Sharing</p>
+      <h2 style="color:var(--cream-50);">The Galaxy Executive Table</h2>
+      <p>Big plates, built for the table to share — straight off the PHD specials board.</p>
+    </div>
+    <div class="sig-grid reveal-stagger">
+      <div class="sig-card glass-card reveal" style="--i:0">
+        <!-- <div class="plate tone-suya"><span class="plate-label">Starter<br>Combo</span></div> -->
+        <img src="images/Gemini_Generated_Image_adyuuradyuuradyu.png" alt="PHD Starter Combo" class="dish-image">
+        <h3>PHD Starter Combo</h3>
+        <p>2 piece puffs, 6 pieces samosa, 4 pieces yam chips, 4 pieces goat meat, 4 pieces chicken, 5 pieces plantain and 4 pieces beef, served with chilli sauce.</p>
+        <div class="price">₦25,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20PHD%20Starter%20Combo%20-%20%E2%82%A625%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </div>
+      <div class="sig-card glass-card reveal" style="--i:1">
+        <!-- <div class="plate tone-prawn"><span class="plate-label">PHD Fish<br>Sauce</span></div> -->
+        <img src="images/Gemini_Generated_Image_r5kof7r5kof7r5ko.png" alt="PHD Fish Sauce" class="dish-image">
+        <h3>Special PHD Fish Sauce</h3>
+        <p>Mackerel, pomo, green pepper, tomato, onion and palm oil, garlic, served with yam, sweet potato and boiled eggs.</p>
+        <div class="price">₦10,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Special%20PHD%20Fish%20Sauce%20-%20%E2%82%A610%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </div>
+      <div class="sig-card glass-card reveal" style="--i:2">
+        <!-- <div class="plate tone-pepper"><span class="plate-label">Prawns<br>Dynamite</span></div> -->
+        <img src="c:\Users\DELL\Downloads\Gemini_Generated_Image_zuvn5zuvn5zuvn5z.png" alt="Prawns Dynamite" class="dish-image">
+        <h3>Prawns Dynamite</h3>
+        <p>Special prawns buffet with avocado, lemon and cocktail sauce, served with BBQ sauce, sweet onion and chilli sauce.</p>
+        <div class="price">₦15,000 <small>NGN</small></div>
+        <a class="btn btn-gold btn-sm order-btn" href="https://wa.me/2348103021788?text=Hi%20PHD%20Restaurant%2C%20I%20want%20to%20place%20order%3A%20Prawns%20Dynamite%20-%20%E2%82%A615%2C000" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.7 1.5 5.3L2 22l4.8-1.5A10 10 0 0 0 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2Zm5.7 14.2c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.5.2.5.3.1.3.1.7-.1 1.3Z"/></svg>
+          Order Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== GALLERY ============== -->
+<section id="gallery">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Inside PHD</p>
+      <h2>Moments at the Table</h2>
+      <p>A look at the dishes, the pass and the room — click any tile for a closer look.</p>
+    </div>
+
+    <div class="masonry reveal" id="galleryGrid">
+      <div class="g-item" style="height:300px" data-title="Plated Jollof Service" data-desc="Our signature jollof, finished at the pass and sent out hot." data-tone="tone-jollof">
+        <div class="g-panel plate tone-jollof" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>Plated Jollof Service</b><span>Mains</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:220px" data-title="The Grill Station" data-desc="Suya and croaker, char-grilled to order on open flame." data-tone="tone-suya">
+        <div class="g-panel plate tone-suya" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>The Grill Station</b><span>Grills</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:260px" data-title="Evening Service" data-desc="Warm light, low music, and a room dressed for the occasion." data-tone="tone-charcoal">
+        <div class="g-panel plate tone-charcoal" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>Evening Service</b><span>Interior</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:200px" data-title="Pepper Soup Ritual" data-desc="Catfish, goat meat or chicken — slow-built heat, served piping hot." data-tone="tone-pepper">
+        <div class="g-panel plate tone-pepper" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>Pepper Soup Ritual</b><span>Native Soups</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:280px" data-title="Native Pot, Egusi" data-desc="Ground melon seed, palm oil and greens, simmered low and slow." data-tone="tone-egusi">
+        <div class="g-panel plate tone-egusi" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>Native Pot, Egusi</b><span>Native Soups</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:230px" data-title="The Seafood Pass" data-desc="Prawns, calamari and croaker, prepped fresh through service." data-tone="tone-prawn">
+        <div class="g-panel plate tone-prawn" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>The Seafood Pass</b><span>Prawns &amp; Fish</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:250px" data-title="Gold Bar &amp; Lounge" data-desc="A quieter corner for a drink before the table is ready." data-tone="tone-cream">
+        <div class="g-panel plate tone-cream" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>Gold Bar &amp; Lounge</b><span>Interior</span></span>
+        </div>
+      </div>
+      <div class="g-item" style="height:210px" data-title="Shawarma Wrap Station" data-desc="Hand-wrapped chicken, beef and vegetarian shawarma, made to order." data-tone="tone-shawarma">
+        <div class="g-panel plate tone-shawarma" style="height:100%;border-radius:inherit;">
+          <span class="g-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
+          <span class="g-cap"><b>Shawarma Station</b><span>Sandwiches</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- lightbox -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image preview">
+  <div class="lb-box">
+    <div class="lb-panel plate" id="lbPanel">
+      <button class="lb-close" id="lbClose" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="lb-cap">
+        <b id="lbTitle">Title</b>
+        <p id="lbDesc">Description</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============== TESTIMONIALS ============== -->
+<section id="testimonials" class="dark">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Guest Notes</p>
+      <h2 style="color:var(--cream-50);">What Port Harcourt Is Saying</h2>
+    </div>
+
+    <div class="t-track-wrap reveal">
+      <div class="t-track" id="tTrack">
+        <div class="t-slide">
+          <div class="t-card glass-card">
+            <div class="t-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+            </div>
+            <p class="t-quote">"Good customer service, clean space, mouth-watering food, and you won't regret spending a kobo."</p>
+            <div class="t-who">
+              <div class="t-avatar">VG</div>
+              <div class="t-meta"><b>Verified Guest</b><span>Dine-in visit</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card glass-card">
+            <div class="t-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+            </div>
+            <p class="t-quote">"They were patient with all my questions and explained everything clearly."</p>
+            <div class="t-who">
+              <div class="t-avatar">VG</div>
+              <div class="t-meta"><b>Verified Guest</b><span>First-time visitor</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="t-card glass-card">
+            <div class="t-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.7-5.4 4.8 1.6 7-6.2-3.7L6 21.1l1.6-7L2.2 9.3l7.1-.7L12 2Z"/></svg>
+            </div>
+            <p class="t-quote">"The food here is fantastic. I really got value for my money."</p>
+            <div class="t-who">
+              <div class="t-avatar">VG</div>
+              <div class="t-meta"><b>Verified Guest</b><span>Repeat customer</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="t-dots" id="tDots"></div>
+      <div class="t-arrows">
+        <button class="t-arrow" id="tPrev" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="t-arrow" id="tNext" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== RESERVATION ============== -->
+<section id="reserve">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Book A Table</p>
+      <h2>Reserve Your Evening</h2>
+    </div>
+
+    <div class="reserve-wrap reveal">
+      <div class="reserve-side">
+        <div>
+          <div class="plate tone-jollof"><span class="plate-label">Reserve<br>Now</span></div>
+          <h3>Save your table before the room fills up.</h3>
+          <p>Walk-ins are always welcome, but a reservation guarantees your seat — especially on weekends and for larger groups.</p>
+          <ul class="reserve-points">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Confirmation within 30 minutes</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Free to cancel or reschedule</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Groups, birthdays &amp; private dining welcome</li>
+          </ul>
+        </div>
+      </div>
+
+      <form class="reserve-form" id="reserveForm" novalidate>
+        <div class="form-success" id="formSuccess">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>
+          <div>
+            <b>Reservation request received</b>
+            <span>We'll confirm by phone or email shortly. See you at PHD.</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="r-name">Full Name</label>
+            <input type="text" id="r-name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="r-phone">Phone Number</label>
+            <input type="tel" id="r-phone" name="phone" placeholder="080X XXX XXXX" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="r-email">Email Address</label>
+          <input type="email" id="r-email" name="email" placeholder="you@email.com" required>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="r-guests">Number of Guests</label>
+            <select id="r-guests" name="guests" required>
+              <option value="">Select guests</option>
+              <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option>
+              <option>4 Guests</option><option>5–8 Guests</option><option>9+ Guests (Private Dining)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="r-date">Date</label>
+            <input type="date" id="r-date" name="date" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="r-time">Time</label>
+            <select id="r-time" name="time" required>
+              <option value="">Select time</option>
+              <option>9:00 AM</option><option>11:00 AM</option><option>1:00 PM</option>
+              <option>3:00 PM</option><option>5:00 PM</option><option>7:00 PM</option>
+              <option>8:30 PM</option><option>10:00 PM</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="r-occasion">Occasion <span style="text-transform:none;font-weight:500;">(optional)</span></label>
+            <input type="text" id="r-occasion" name="occasion" placeholder="Birthday, anniversary…">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="r-notes">Special Requests</label>
+          <textarea id="r-notes" name="notes" placeholder="Allergies, seating preference, anything we should know…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-block">Confirm Reservation</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============== LOCATION ============== -->
+<section id="location">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">Find Us</p>
+      <h2>Visit PHD Restaurant</h2>
+    </div>
+
+    <div class="loc-grid reveal">
+      <div class="loc-map">
+        <iframe
+          src="https://www.google.com/maps?q=17+Apara+Road,+GRA,+Port+Harcourt,+Rivers+State,+Nigeria&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Map showing PHD Restaurant location at 17 Apara Road, GRA, Port Harcourt">
+        </iframe>
+      </div>
+
+      <div class="loc-cards">
+        <div class="loc-card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-7.4-7-12a7 7 0 0 1 14 0c0 4.6-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+          <div>
+            <h4>Address</h4>
+            <p>17 Apara Road, GRA<br>Port Harcourt, Rivers State, Nigeria</p>
+          </div>
+        </div>
+        <div class="loc-card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1Z"/></svg></div>
+          <div>
+            <h4>Phone</h4>
+            <p><a href="tel:+2348103021788">0810 302 1788</a></p>
+          </div>
+        </div>
+        <div class="loc-card">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+          <div>
+            <h4>Business Hours</h4>
+            <p>Monday – Sunday<br>Open Daily</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============== FOOTER ============== -->
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#hero" class="logo"><span class="mark">PHD</span><span class="sub">Restaurant</span></a>
+      <p>Fine dining in the heart of GRA, Port Harcourt — native soups, continental classics, and everything in between.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="PHD Restaurant on Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="PHD Restaurant on Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 4h-2a4 4 0 0 0-4 4v3H7v4h2v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V4Z"/></svg></a>
+        <a href="#" aria-label="PHD Restaurant on X"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+        <a href="#" aria-label="PHD Restaurant on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 1 1-3.8-7.1L21 3l-1 4.3a8.5 8.5 0 0 1 1 4.2Z"/><path d="M8 9.5c.3 2.7 2.3 4.7 5 5"/></svg></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#reserve">Reserve a Table</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li class="addr">17 Apara Road, GRA<br>Port Harcourt, Rivers State</li>
+        <li><a href="tel:+2348103021788">0810 302 1788</a></li>
+        <li>Open Daily</li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h5>Newsletter</h5>
+      <p style="font-size:14px;margin-bottom:14px;">Specials, new dishes and event nights — straight to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Email address" required aria-label="Email address">
+        <button type="submit">Join</button>
+      </form>
+      <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+      <p class="newsletter-success" id="newsletterSuccess">You're on the list — thank you!</p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> PHD Restaurant. All rights reserved.</span>
+    <span>17 Apara Road, GRA, Port Harcourt, Rivers State, Nigeria</span>
+  </div>
+</footer>
+
+<button id="totop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- loader ---------- */
+  window.addEventListener('load', function(){
+    var l = document.getElementById('loader');
+    setTimeout(function(){ l.classList.add('hide'); }, 450);
+  });
+  // safety: hide loader anyway after 2.5s
+  setTimeout(function(){ document.getElementById('loader').classList.add('hide'); }, 2500);
+
+  /* ---------- year ---------- */
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  /* ---------- min date for reservation ---------- */
+  var dateInput = document.getElementById('r-date');
+  if(dateInput){
+    var t = new Date();
+    var iso = t.toISOString().split('T')[0];
+    dateInput.setAttribute('min', iso);
+  }
+
+  /* ---------- navbar scroll state + progress ---------- */
+  var navbar = document.getElementById('navbar');
+  var progress = document.getElementById('progress');
+  var totop = document.getElementById('totop');
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    navbar.classList.toggle('scrolled', y > 40);
+    totop.classList.toggle('show', y > 600);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+  }
+  document.addEventListener('scroll', onScroll, { passive:true });
+  onScroll();
+  totop.addEventListener('click', function(){ window.scrollTo({ top:0, behavior:'smooth' }); });
+
+  /* ---------- mobile menu ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mobileMenu = document.getElementById('mobile-menu');
+  function closeMobile(){
+    navToggle.classList.remove('active');
+    navToggle.setAttribute('aria-expanded','false');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  navToggle.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    navToggle.classList.toggle('active', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true':'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMobile); });
+
+  /* ---------- scroll reveal ---------- */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold:0.12 });
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- menu filter ---------- */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var dishCards = document.querySelectorAll('#menuGrid .dish-card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      dishCards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  /* ---------- gallery lightbox ---------- */
+  var lightbox = document.getElementById('lightbox');
+  var lbPanel = document.getElementById('lbPanel');
+  var lbTitle = document.getElementById('lbTitle');
+  var lbDesc = document.getElementById('lbDesc');
+  var lbClose = document.getElementById('lbClose');
+  var toneClasses = ['tone-jollof','tone-egusi','tone-suya','tone-pepper','tone-prawn','tone-rice','tone-pasta','tone-cream','tone-charcoal','tone-shawarma','tone-breakfast','tone-salad'];
+
+  document.querySelectorAll('.g-item').forEach(function(item){
+    item.addEventListener('click', function(){
+      lbTitle.textContent = item.getAttribute('data-title');
+      lbDesc.textContent = item.getAttribute('data-desc');
+      toneClasses.forEach(function(c){ lbPanel.classList.remove(c); });
+      lbPanel.classList.add(item.getAttribute('data-tone'));
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  function closeLB(){ lightbox.classList.remove('open'); document.body.style.overflow=''; }
+  lbClose.addEventListener('click', closeLB);
+  lightbox.addEventListener('click', function(e){ if(e.target === lightbox){ closeLB(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeLB(); closeMobile(); } });
+
+  /* ---------- testimonials carousel ---------- */
+  var track = document.getElementById('tTrack');
+  var slides = track.children.length;
+  var dotsWrap = document.getElementById('tDots');
+  var current = 0;
+  for(var i=0;i<slides;i++){
+    var d = document.createElement('button');
+    d.className = 't-dot' + (i===0?' active':'');
+    d.setAttribute('aria-label','Go to review '+(i+1));
+    (function(idx){ d.addEventListener('click', function(){ goTo(idx); }); })(i);
+    dotsWrap.appendChild(d);
+  }
+  function goTo(i){
+    current = (i + slides) % slides;
+    track.style.transform = 'translateX(-' + (current*100) + '%)';
+    dotsWrap.querySelectorAll('.t-dot').forEach(function(dot,idx){ dot.classList.toggle('active', idx===current); });
+  }
+  document.getElementById('tPrev').addEventListener('click', function(){ goTo(current-1); });
+  document.getElementById('tNext').addEventListener('click', function(){ goTo(current+1); });
+
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var autoplay;
+  function startAutoplay(){ if(reducedMotion) return; autoplay = setInterval(function(){ goTo(current+1); }, 5500); }
+  function stopAutoplay(){ clearInterval(autoplay); }
+  startAutoplay();
+  var tWrap = document.querySelector('.t-track-wrap');
+  tWrap.addEventListener('mouseenter', stopAutoplay);
+  tWrap.addEventListener('mouseleave', startAutoplay);
+  tWrap.addEventListener('focusin', stopAutoplay);
+  tWrap.addEventListener('focusout', startAutoplay);
+
+  /* ---------- reservation form (front-end demo) ---------- */
+  var form = document.getElementById('reserveForm');
+  var success = document.getElementById('formSuccess');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!form.checkValidity()){ form.reportValidity(); return; }
+    success.classList.add('show');
+    success.scrollIntoView({ behavior:'smooth', block:'center' });
+    form.reset();
+  });
+
+  /* ---------- newsletter (front-end demo) ---------- */
+  var nForm = document.getElementById('newsletterForm');
+  var nSuccess = document.getElementById('newsletterSuccess');
+  nForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    nSuccess.classList.add('show');
+    nForm.reset();
+  });
+
+})();
+</script>
+</body>
+</html>
